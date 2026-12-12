@@ -1,0 +1,23 @@
+{
+  "date_utc": "2026-12-12T09:09:48+00:00",
+  "cpu": "AMD Ryzen 7 6800H with Radeon Graphics",
+  "logical_cpus": 16,
+  "physical_cores": "8",
+  "os": "Windows-11-10.0.26300-SP0",
+  "memory": "23.2Gi",
+  "gcc": "clang version 23.1.7 (https://github.com/msys2/MINGW-packages 253c93ee2d549c2a3d50317fad8abb09541a8985)",
+  "openmp": "#define _OPENMP 202011",
+  "cxx_flags": "-O2 -fopenmp (CMake Release)",
+  "java": "openjdk version \"17.0.20.1\" 2026-08-18",
+  "jvm_flags": "-Xms3g -Xmx3g",
+  "python": "3.13.17",
+  "threads": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "repeats": 10,
+  "warmup": 3
+}

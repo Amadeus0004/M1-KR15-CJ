@@ -1,0 +1,26 @@
+{
+  "chain": {
+    "t1": 15,
+    "tinf": 15
+  },
+  "diamond": {
+    "t1": 11,
+    "tinf": 8
+  },
+  "fanin": {
+    "t1": 13,
+    "tinf": 3
+  },
+  "independent": {
+    "t1": 36,
+    "tinf": 8
+  },
+  "layers": {
+    "t1": 22,
+    "tinf": 7
+  },
+  "tree": {
+    "t1": 25,
+    "tinf": 7
+  }
+}

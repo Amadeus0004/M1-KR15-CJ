@@ -1,0 +1,15 @@
+{
+  "graph": "data/graphs/abstract_A.csv",
+  "nodes": 74,
+  "edges": 157,
+  "max_in_degree": 12,
+  "max_out_degree": 12,
+  "T1": 383,
+  "Tinf": 46,
+  "average_parallelism": 8.32609,
+  "max_width": 12,
+  "critical_path": ["SRC", "L1_N5", "L2_N11", "L3_N9", "L4_N2", "L5_N7", "L6_N6", "SINK"],
+  "level_width": [1, 12, 12, 12, 12, 12, 12, 1],
+  "level_work": [2, 66, 63, 57, 64, 68, 61, 2],
+  "bound_by_threads": {"1": {"Tp_lower": 383, "speedup_upper": 1}, "2": {"Tp_lower": 191.5, "speedup_upper": 2}, "4": {"Tp_lower": 95.75, "speedup_upper": 4}, "8": {"Tp_lower": 47.875, "speedup_upper": 8}, "16": {"Tp_lower": 46, "speedup_upper": 8.32609}}
+}

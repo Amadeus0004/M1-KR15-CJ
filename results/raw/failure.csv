@@ -1,0 +1,5 @@
+lang,mode,graph,executor,threads,priority,rep,warmup,time_ns,checksum,reference,correct,failed,cancelled,label
+cpp,abstract,abstract_A,omp,2,0,0,0,30373900,67d6747262d8c5e2,63d03e382f65c555,0,1,61,fail-fast
+java,abstract,abstract_A,custom-fifo,2,0,0,0,44197700,67d6747262d8c5e2,63d03e382f65c555,0,1,56,fail-fast
+cpp,abstract,abstract_A,omp,2,0,0,0,130689300,67d6747262d8c5e2,63d03e382f65c555,0,1,18,continue
+java,abstract,abstract_A,custom-fifo,2,0,0,0,125620900,67d6747262d8c5e2,63d03e382f65c555,0,1,18,continue

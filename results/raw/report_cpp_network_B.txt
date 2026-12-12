@@ -1,0 +1,90 @@
+records_valid 3988082
+records_dropped 11918
+protocol TCP packets 2090549 bytes 1977682248
+protocol UDP packets 1865721 bytes 1089519618
+protocol ICMP packets 19861 bytes 15495344
+protocol OTHER packets 11951 bytes 9346935
+slice eMBB ul_bytes 81880346 dl_bytes 2895573197
+slice URLLC ul_bytes 47329641 dl_bytes 47386781
+slice mMTC ul_bytes 16882768 dl_bytes 2991412
+ul_dl_ratio_permille 49
+active_cells 48
+top_cell 1 cell 16 ul_bytes 3754580 dl_bytes 96657277 total_bytes 100411857
+top_cell 2 cell 1 ul_bytes 4745011 dl_bytes 93782677 total_bytes 98527688
+top_cell 3 cell 15 ul_bytes 3672952 dl_bytes 93052538 total_bytes 96725490
+top_cell 4 cell 43 ul_bytes 3527326 dl_bytes 92826006 total_bytes 96353332
+top_cell 5 cell 21 ul_bytes 3569521 dl_bytes 86271539 total_bytes 89841060
+gtpu_tunnels 41612
+gtpu_teid_mismatches 7995
+active_ues 37997
+top_ue 1 ue 12913 packets 31177 bytes 29428929
+top_ue 2 ue 3060 packets 27214 bytes 25631517
+top_ue 3 ue 15130 packets 26900 bytes 25312473
+top_ue 4 ue 5240 packets 24724 bytes 23441875
+top_ue 5 ue 18798 packets 21679 bytes 20501225
+top_ue 6 ue 35383 packets 19051 bytes 18071179
+top_ue 7 ue 898 packets 17353 bytes 16445749
+top_ue 8 ue 6318 packets 15005 bytes 14233058
+top_ue 9 ue 21789 packets 14040 bytes 13308393
+top_ue 10 ue 27027 packets 13893 bytes 13133782
+flows 208657
+top_flow 1 93.163.61.171:443 -> 10.0.112.246:45046 TCP packets 8769 bytes 10080149 sessions 54
+top_flow 2 93.122.8.167:443 -> 10.0.50.113:39944 TCP packets 8244 bytes 9491704 sessions 28
+top_flow 3 93.227.248.126:443 -> 10.0.50.113:55441 TCP packets 8229 bytes 9473116 sessions 26
+top_flow 4 93.148.241.206:443 -> 10.0.50.113:52447 UDP packets 8227 bytes 9459240 sessions 46
+top_flow 5 93.186.111.138:443 -> 10.0.138.55:44311 TCP packets 7587 bytes 8742900 sessions 42
+top_flow 6 93.201.200.163:443 -> 10.0.138.55:56814 TCP packets 7591 bytes 8736987 sessions 29
+top_flow 7 93.227.248.126:443 -> 10.0.33.206:39502 TCP packets 5843 bytes 6746551 sessions 26
+top_flow 8 93.103.164.144:443 -> 10.0.14.153:58745 TCP packets 5450 bytes 6276680 sessions 34
+top_flow 9 93.100.208.81:443 -> 10.0.11.244:36537 UDP packets 5461 bytes 6272346 sessions 22
+top_flow 10 93.135.57.2:443 -> 10.0.11.244:39531 TCP packets 5390 bytes 6188354 sessions 26
+sessions 1122547
+window_groups 144
+peaks 217
+peak 1 cell 0 slice eMBB window 90 bytes 1622819
+peak 2 cell 0 slice mMTC window 90 bytes 6164
+peak 3 cell 1 slice eMBB window 34 bytes 4506935
+peak 4 cell 1 slice eMBB window 35 bytes 4482645
+peak 5 cell 1 slice URLLC window 34 bytes 192776
+peak 6 cell 1 slice URLLC window 35 bytes 194083
+peak 7 cell 1 slice mMTC window 34 bytes 11017
+peak 8 cell 1 slice mMTC window 35 bytes 11079
+peak 9 cell 2 slice eMBB window 8 bytes 2145941
+peak 10 cell 2 slice eMBB window 74 bytes 1914722
+sessions_per_ue_mean 29 mad 24
+anomalous_ues 656
+anomalous_ue 13 sessions 104
+anomalous_ue 28 sessions 103
+anomalous_ue 34 sessions 108
+anomalous_ue 120 sessions 102
+anomalous_ue 190 sessions 107
+anomalous_ue 304 sessions 102
+anomalous_ue 362 sessions 104
+anomalous_ue 399 sessions 103
+anomalous_ue 492 sessions 108
+anomalous_ue 494 sessions 104
+flagged_cells 23
+flagged_cell 1 peaks 6
+flagged_cell 3 peaks 6
+flagged_cell 4 peaks 9
+flagged_cell 5 peaks 9
+flagged_cell 7 peaks 11
+flagged_cell 8 peaks 6
+flagged_cell 9 peaks 5
+flagged_cell 14 peaks 6
+flagged_cell 15 peaks 12
+flagged_cell 16 peaks 8
+flagged_cell 21 peaks 6
+flagged_cell 22 peaks 6
+flagged_cell 23 peaks 12
+flagged_cell 26 peaks 6
+flagged_cell 28 peaks 6
+flagged_cell 29 peaks 13
+flagged_cell 31 peaks 6
+flagged_cell 34 peaks 6
+flagged_cell 36 peaks 5
+flagged_cell 37 peaks 10
+flagged_cell 39 peaks 6
+flagged_cell 40 peaks 5
+flagged_cell 42 peaks 9
+checksum 1e5e5ec7b600f21b

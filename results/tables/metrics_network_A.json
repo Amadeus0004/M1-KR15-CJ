@@ -1,0 +1,15 @@
+{
+  "graph": "data/graphs/network_A.csv",
+  "nodes": 68,
+  "edges": 100,
+  "max_in_degree": 8,
+  "max_out_degree": 3,
+  "T1": 12325,
+  "Tinf": 1951,
+  "average_parallelism": 6.31727,
+  "max_width": 24,
+  "critical_path": ["READ_8", "PREPROC_8", "GTPU_8", "SESSION_8", "FLOW_8", "FLOW_ALL", "TOPCOMM", "FINAL"],
+  "level_width": [8, 8, 24, 11, 12, 2, 2, 1],
+  "level_work": [4776, 1141, 1791, 1837, 2207, 499, 73, 1],
+  "bound_by_threads": {"1": {"Tp_lower": 12325, "speedup_upper": 1}, "2": {"Tp_lower": 6162.5, "speedup_upper": 2}, "4": {"Tp_lower": 3081.25, "speedup_upper": 4}, "8": {"Tp_lower": 1951, "speedup_upper": 6.31727}, "16": {"Tp_lower": 1951, "speedup_upper": 6.31727}}
+}
