@@ -7,7 +7,7 @@
 
 Освен абстрактния режим, който е основата на заданието, има **мрежов режим**. В него върховете на графа са реални операции върху синтетичен 5G пакетен трафик: парсване, филтриране, статистики по протокол, slice и клетка, GTP-U тунели, сесии, потоци, времеви прозорци, пикове и аномалии.
 
-Подробното описание, резултатите и анализът са в `documentation.docx`. Изходният текст на документацията е в `docs/documentation.md`.
+Подробното описание, резултатите и анализът са в `documentation.docx`.
 
 ## Структура
 
@@ -20,7 +20,7 @@ data/traffic/   синтетичният 5G трафик (не е в архив�
 tools/          gen_graphs.py, gen_traffic.py, calibrate_graphs.py
 scripts/        build_all.sh, run_tests.sh, run_experiments.py, plot.py, compare_reports.py, package.sh, gui.py (+ gui_static/)
 results/        raw/ (сурови измервания), tables/, figures/
-docs/           documentation.md, изображения на графовете (docs/graphs)
+docs/graphs/    изображения на графовете
 ```
 
 ## Зависимости
@@ -33,7 +33,6 @@ docs/           documentation.md, изображения на графовете
 | Maven | 3.8 | изтегля JUnit 5 при първото изграждане |
 | Python | 3.9+ | `pip install numpy matplotlib` |
 | Graphviz | 2.40+ | командата `dot`, за изображенията на графовете |
-| pandoc + XeLaTeX | по избор | само за повторно генериране на PDF |
 
 Под Windows ползвай WSL (Ubuntu) или MSYS2. MSVC поддържа само OpenMP 2.0 и няма `task depend`.
 
@@ -183,4 +182,4 @@ python3 scripts/gui.py
 ./scripts/package.sh
 ```
 
-Създава `dist/M1-KR15-CJ.zip` с PDF документацията, изходния код, README, build и конфигурационните файлове, графовете, суровите данни, таблиците и графиките. Трафикът не влиза в архива, защото е около 300 MB. Генерира се с `tools/gen_traffic.py`.
+Създава `dist/M1-KR15-CJ.zip` с документацията (documentation.docx), изходния код, README, build и конфигурационните файлове, графовете, суровите данни, таблиците и графиките. Трафикът не влиза в архива, защото е около 300 MB. Генерира се с `tools/gen_traffic.py`.
